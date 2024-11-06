@@ -9,6 +9,7 @@ require('lazy').setup(
 		require 'plugins/lint',
 		require 'plugins/lspconfig',
 		require 'plugins/mini',
+		require 'plugins/neo-tree',
 		require 'plugins/telescope',
 		require 'plugins/which-key'
 	},
