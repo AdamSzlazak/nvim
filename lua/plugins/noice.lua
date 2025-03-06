@@ -15,8 +15,22 @@ return {
   },
 
   config = function()
+    -- Configure nvim-notify with correct background color
     require('notify').setup {
-      background_colour = '#000000',
+      background_colour = '#000000', -- Set the desired background color
+    }
+
+    -- Set notify as the default notification handler
+    vim.notify = require 'notify'
+
+    -- Configure noice.nvim
+    require('noice').setup {
+      presets = {
+        command_palette = true,
+      },
+      notify = {
+        enabled = true,
+      },
     }
   end,
 }
