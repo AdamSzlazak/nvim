@@ -3,7 +3,7 @@ return {
   name = 'catppuccin',
   priority = 1000,
   opts = {
-    transparent_background = true,
+    -- transparent_background = true,
     color_overrides = {
       all = {
         base = '#000000',
