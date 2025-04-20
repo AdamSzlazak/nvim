@@ -1,6 +1,7 @@
 require('lazy').setup({
   require 'plugins/autopairs',
   require 'plugins/cattppucin',
+  require 'plugins/cinnamon',
   require 'plugins/cmake-tools',
   require 'plugins/cmp',
   require 'plugins/conform',
