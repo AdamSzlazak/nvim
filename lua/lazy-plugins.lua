@@ -12,6 +12,7 @@ require('lazy').setup({
   require 'plugins/lspconfig',
   require 'plugins/mini',
   require 'plugins/neo-tree',
+  require 'plugins/no-neck-pain',
   require 'plugins/noice',
   require 'plugins/telescope',
   require 'plugins/which-key',
