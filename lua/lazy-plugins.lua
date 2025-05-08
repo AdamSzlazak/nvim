@@ -15,6 +15,7 @@ require('lazy').setup({
   require 'plugins/no-neck-pain',
   require 'plugins/noice',
   require 'plugins/telescope',
+  require 'plugins/treesitter',
   require 'plugins/which-key',
 }, {
   ui = {
