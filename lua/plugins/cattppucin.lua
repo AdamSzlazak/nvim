@@ -18,6 +18,9 @@ return {
         }
       end,
     },
+    integrations = {
+      treesitter = true,
+    },
   },
   init = function()
     vim.cmd.colorscheme 'catppuccin-mocha'
