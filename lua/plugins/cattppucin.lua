@@ -11,6 +11,13 @@ return {
         crust = '#000000',
       },
     },
+    highlight_overrides = {
+      mocha = function(mocha)
+        return {
+          LineNr = { fg = '#d75f00' },
+        }
+      end,
+    },
   },
   init = function()
     vim.cmd.colorscheme 'catppuccin-mocha'
