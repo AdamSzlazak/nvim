@@ -7,13 +7,9 @@ return {
       extra = true,
     },
     options = {
-      mode = 'cursors',
+      mode = 'cursor',
       count_only = false,
-      delay = 5,
-    },
-    step_size = {
-      vertical = 1,
-      horizontal = 2,
+      delay = 10,
     },
   },
 }
