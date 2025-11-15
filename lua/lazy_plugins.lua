@@ -5,7 +5,7 @@ require('lazy').setup(
         require 'plugins.lsp',
         require 'plugins.telescope',
         require 'plugins.which_key',
-        require 'plugins.tokyonight'
+        require 'colorschemes.tokyonight'
     },
     {
         ui = {
@@ -28,4 +28,3 @@ require('lazy').setup(
     }
 )
 
-vim.cmd [[colorscheme tokyonight]]
