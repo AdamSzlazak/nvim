@@ -18,5 +18,6 @@ require("lazy").setup({
 	spec = {
 		{import = "plugins"},
 		{import = "colorschemes"}
-	}
+	},
+	checker = {enabled = true},
 })
