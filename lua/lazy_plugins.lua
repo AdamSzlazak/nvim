@@ -2,6 +2,7 @@ require("lazy").setup({
 	require("plugins.autopairs"),
 	require("plugins.cmp"),
 	require("plugins.lsp"),
+	require("plugins.noice"),
 	require("plugins.telescope"),
 	require("plugins.which_key"),
 	require("colorschemes.tokyonight"),
