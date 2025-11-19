@@ -1,6 +1,7 @@
 require("lazy").setup({
 	require("plugins.autopairs"),
 	require("plugins.cmp"),
+	require("plugins.gitsigns"),
 	require("plugins.lsp"),
 	require("plugins.noice"),
 	require("plugins.telescope"),
