@@ -27,6 +27,11 @@ return {
 			vim.keymap.set("n", "<leader>sh", pick.builtin.help, { desc = "[S]earch [H]elp" })
 			vim.keymap.set("n", "<leader>sg", pick.builtin.grep_live, { desc = "[S]earch [G]rep" })
 
+			local files = require("mini.files")
+
+			files.setup()
+			vim.keymap.set("n", "\\", files.open, { desc = "[\\] Open file explorer" })
+
 			-- statusline
 			local statusline = require("mini.statusline")
 			statusline.setup({ use_icons = vim.g.have_nerd_font })
