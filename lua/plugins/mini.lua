@@ -29,7 +29,15 @@ return {
 
 			local files = require("mini.files")
 
-			files.setup()
+			files.setup({
+				windows = {
+					max_number = 5,
+					preview = true,
+					width_focus = 50,
+					width_nofocus = 15,
+					width_preview = 60,
+				},
+			})
 			vim.keymap.set("n", "\\", files.open, { desc = "[\\] Open file explorer" })
 
 			-- statusline
