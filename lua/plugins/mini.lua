@@ -46,6 +46,16 @@ return {
 			statusline.section_location = function()
 				return "%2l:%-2v"
 			end
+
+			local icons = require("mini.icons")
+			icons.setup()
+
+			local animate = require("mini.animate")
+			animate.setup({
+				cursor = {
+					enable = true,
+				},
+			})
 		end,
 	},
 }
