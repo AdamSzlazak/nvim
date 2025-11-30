@@ -55,6 +55,9 @@ return {
 				cursor = {
 					enable = true,
 				},
+				scroll = {
+					enable = true,
+				},
 			})
 		end,
 	},
