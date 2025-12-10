@@ -7,6 +7,7 @@ require("lazy").setup({
 	require("plugins.mini"),
 	-- require("plugins.telescope"),
 	require("plugins.treesitter"),
+	require("plugins.todo"),
 	require("plugins.which_key"),
 	require("colorschemes.tokyonight"),
 }, {
