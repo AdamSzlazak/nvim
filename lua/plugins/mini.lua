@@ -56,7 +56,7 @@ return {
 					width_preview = 60,
 				},
 			})
-			vim.keymap.set("n", "\\", files.open, { desc = "[\\] Open file explorer" })
+			vim.keymap.set("n", "<localleader>f", files.open, { desc = "[f] Open file explorer" })
 
 			-- statusline
 			local statusline = require("mini.statusline")
