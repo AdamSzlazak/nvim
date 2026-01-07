@@ -12,7 +12,7 @@ return {
 			on_highlights = function(hl, c)
 				-- current line number
 				hl.CursorLineNr = { fg = "#d75f00" }
-				hl.LineNrAbove = { fg = "#ffffff" }
+				hl.LineNrAbove = { fg = "#0087af" }
 				hl.LineNrBelow = { fg = "#0087af" }
 				hl.LineNrInactive = { fg = "#000000" }
 			end,
