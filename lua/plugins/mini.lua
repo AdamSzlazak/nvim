@@ -77,6 +77,8 @@ return {
 					enable = true,
 				},
 			})
+			local surround = require("mini.surround")
+			surround.setup()
 		end,
 	},
 }
