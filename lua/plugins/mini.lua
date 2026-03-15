@@ -48,8 +48,11 @@ return {
 			local files = require("mini.files")
 
 			files.setup({
+				mappings = {
+					close = "<Esc>",
+				},
 				windows = {
-					max_number = 5,
+					max_number = math.huge,
 					preview = true,
 					width_focus = 50,
 					width_nofocus = 15,
