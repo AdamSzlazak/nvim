@@ -82,6 +82,8 @@ return {
 			})
 			local surround = require("mini.surround")
 			surround.setup()
+			local textobjects = require("mini.ai")
+			textobjects.setup({})
 		end,
 	},
 }
