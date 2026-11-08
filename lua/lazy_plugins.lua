@@ -31,4 +31,6 @@ require("lazy").setup({
 	},
 })
 
+vim.cmd("packadd nvim.undotree")
+
 vim.cmd([[colorscheme tokyonight-night]])
